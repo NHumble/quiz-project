@@ -178,7 +178,7 @@ export default function Home() {
             className="text-lg mb-8"
             style={{ color: "#7a5c3e", fontFamily: "var(--font-source-sans), sans-serif" }}
           >
-            Answer 6 quick questions to discover your perfect brew.
+            Answer 6 quick questions to discover your perfect brew. ☕
           </p>
           <button
             onClick={() => { setShuffledQuestions(shuffleAnswers(questions)); setScreen("quiz"); }}
